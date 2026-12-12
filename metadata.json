@@ -1,0 +1,6 @@
+{
+  "name": "CampusConnect | GECP Clubs",
+  "description": "GEC Palamu student dashboard for college clubs, upcoming events, campus news, and club applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
